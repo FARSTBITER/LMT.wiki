@@ -1,0 +1,1 @@
+<p>Content on this wiki is licensed under MIT unless otherwise noted, additional terms may apply. Not an official Minecraft website. We are not associated with Mojang, Microsoft or FabricMC Dev team.</p>
