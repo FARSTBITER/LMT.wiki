@@ -1,0 +1,2 @@
+<h1>Block of Sulfur</h1>
+<p>Well... This block is ore sulfur... What were you expecting? Generates in the Nether up to 16 veins per chunk, up to 12 blocks at height 6-118. When mined, it yields 0-1XP and sulfur (Fortune enchantments apply). When mined with the "Silk Touch" enchantment, it drops a block of ore. It can also be used to make an instrument into a music block (baserdum), smelting&blasting into sulfur (with 1XP). And don't try to mine it by hand, use any pickaxe.</p>
