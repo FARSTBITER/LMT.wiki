@@ -1,0 +1,9 @@
+<table>
+<tr>
+<td align="center" colspan="2"><b>Structural</b></td>
+</tr>
+<tr>
+<td><b>Ore/Mineral</b></td>
+<td><a href="https://github.com/FARSTBITER/LMT/wiki/Block-of-Sulfure"><b>Block of Sulfur</b></a></td>
+</tr>
+</table>
