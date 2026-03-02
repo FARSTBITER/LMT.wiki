@@ -4,6 +4,6 @@
 </tr>
 <tr>
 <td><b>Ore/Mineral</b></td>
-<td><a href="https://github.com/FARSTBITER/LMT/wiki/Block-of-Sulfure"><b>Block of Sulfur</b></a></td>
+<td><a href="https://github.com/FARSTBITER/LMT/wiki/Block-of-Sulfure"><b>Block of Sulfur</b></a>, <a href="https://github.com/FARSTBITER/LMT/wiki/Nether-Sulfur-Ore"><b>Nether Sulfur Ore</b></a></td>
 </tr>
 </table>
