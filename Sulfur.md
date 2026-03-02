@@ -1,2 +1,2 @@
 <h1>Sulfur</h1>
-<p>Sulfur is a slightly weaker Nether equivalent of coal. It's also suitable for manually crafting gunpowder. It can be found as ore, in bastions and traded with piglins. It's used as fuel in furnaces (for 4 operations) and in minecarts with furnace. It can also replace coal in crafting campfires, torches, and fire charges.</p>
+<p>Sulfur is a slightly weaker Nether equivalent of coal. It's also suitable for manually crafting gunpowder. It can be found as ore, in bastions (any chest, 30%, 2-4q), traded with piglins (5%, 4-6q) or drops from blaze (30%, 0-1q). It's used as fuel in furnaces (for 4 operations) and in minecarts with furnace. It can also replace coal in crafting campfires, torches, and fire charges.</p>
