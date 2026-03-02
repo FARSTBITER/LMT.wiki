@@ -1,0 +1,2 @@
+<h1>Block of Sulfur</h1>
+<p>Well... This block is made from sulfur... What were you expecting? Be careful, it can burn when set on fire (10% chance), but it can also be used as fuel in furnaces (40 items) and to make an instrument into a music block (baserdum). And don't try to mine it by hand, use any pickaxe.</p>
