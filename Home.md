@@ -19,7 +19,7 @@
 <td align="center" colspan="2"><b>Features</b></td>
 </tr>
 <tr>
-<td>Blocks</td>
-<td>Items</td>
+<td><b>Blocks</b></td>
+<td><a href="https://github.com/FARSTBITER/LMT/wiki/Items"><b>Items</b></a></td>
 </tr>
 </table>
