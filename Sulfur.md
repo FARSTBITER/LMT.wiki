@@ -50,6 +50,7 @@
 <h3>Crafting</h3>
 <p><img src="https://i.ibb.co/0pwXPL1T/Craft-Sulfur.png"></img></p>
 <h3>Smelting & Blasting</h3>
+<p><img src="https://i.ibb.co/Q3F5DXcZ/Smelting-Sulfur.png"></img></p>
 <h2>Usage</h2>
 <h3>Crafting Ingredient</h3>
 <p><img src="https://i.ibb.co/Kc9FjVHV/Craft-Sulfur-Block.png"></img></p>
