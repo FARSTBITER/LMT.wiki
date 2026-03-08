@@ -9,7 +9,7 @@
 </tr>
 <tr>
 <td>Fabric</td>
-<td>0.1.0 (currently in development)</td>
+<td>0.1.0</td>
 <td>Only Fabric API</td>
 <td>FARSTBITER</td>
 </tr>
