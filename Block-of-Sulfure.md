@@ -38,4 +38,4 @@
 <h3>Fuel</h3>
 <p><img src="https://i.ibb.co/BH9Qs3t5/sulfur-block-fuel.png"></img></p>
 <h3>Note Blocks</h3>
-<p>Niter ore can be placed under note blocks to produce "bass drum" sounds.</p>
+<p>Block of sulfur can be placed under note blocks to produce "bass drum" sounds.</p>
