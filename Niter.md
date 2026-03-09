@@ -25,6 +25,21 @@
 <td>5%</td>
 </tr>
 </table>
+<h3>Generated Loot</h3>
+<table>
+<tr>
+<td><b>Structure</b></td>
+<td><b>Container</b></td>
+<td><b>Chance</b></td>
+<td><b>Count</b></td>
+</tr>
+<tr>
+<td><b>Desert Pyramide</b></td>
+<td>Main chest</td>
+<td>40%</td>
+<td>4-8</td>
+</tr>
+</table>
 <h2>Usage</h2>
 <h3>Crafting Ingredient</h3>
 <p><img src="https://i.ibb.co/jv60nS2X/niter-block.png"></img></p>
