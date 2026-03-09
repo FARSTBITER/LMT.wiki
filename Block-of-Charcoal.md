@@ -36,6 +36,6 @@
 <h3>Crafting Ingredient</h3>
 <p><img src="https://i.ibb.co/6cKG0TP8/charcoal.png"></img></p>
 <h3>Fuel</h3>
-<p><img src="https://i.ibb.co/KjNFSrKP/charcoal-block-fuel.png"></img></p>
+<p><img src="https://i.ibb.co/svp7M1PS/charcoal-block-fuel-fixed.png"></img></p>
 <h3>Note Blocks</h3>
 <p>Charcoal block can be placed under note blocks to produce "bass drum" sounds.</p>
