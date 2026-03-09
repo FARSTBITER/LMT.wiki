@@ -8,12 +8,6 @@
 <h3>Smelting & Blasting</h3>
 <p><img src="https://i.ibb.co/7t5bds2S/Smelting-Niter-from-ore.png"></img></p>
 <p><img src="https://i.ibb.co/xSmpbbGK/Smelting-Niter-from-deepslate-ore.png"></img></p>
-<h2>Usage</h2>
-<h3>Crafting Ingredient</h3>
-<p><img src="https://i.ibb.co/jv60nS2X/niter-block.png"></img></p>
-<p><img src="https://i.ibb.co/xSXdZDnS/Craft-Gunpowder.png"></img></p>
-<h3>Fuel</h3>
-<p><img src="https://i.ibb.co/TMyR1pp4/niter-fuel.png"></img></p>
 <h3>Wandering Trader</h3>
 <table>
 <tr>
@@ -31,3 +25,9 @@
 <td>5%</td>
 </tr>
 </table>
+<h2>Usage</h2>
+<h3>Crafting Ingredient</h3>
+<p><img src="https://i.ibb.co/jv60nS2X/niter-block.png"></img></p>
+<p><img src="https://i.ibb.co/xSXdZDnS/Craft-Gunpowder.png"></img></p>
+<h3>Fuel</h3>
+<p><img src="https://i.ibb.co/TMyR1pp4/niter-fuel.png"></img></p>
