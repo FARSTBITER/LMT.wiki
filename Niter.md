@@ -1,8 +1,8 @@
 <h1>Niter</h1>
-<p>Niter is a mineral item mainly obtained from niter ore & deepslate niter ore. It is primarily used for crafting gunpowder, as well as fuel</p>
+<p>Niter is a mineral item mainly obtained from <a href="https://github.com/FARSTBITER/LMT/wiki/Niter-Ore">niter ore</a> & <a href="https://github.com/FARSTBITER/LMT/wiki/Deepslate-Niter-Ore">deepslate niter ore</a>. It is primarily used for crafting gunpowder, as well as fuel</p>
 <h2>Obtaining</h2>
 <h3>Mining</h3>
-<p>Niter ore and Deepslate niter ore when mined using a pickaxe drops 1 piece of niter. If the pickaxe is enchanted with Fortune, it may drop an extra piece per level of Fortune, up to a maximum of 4 with Fortune III.</p>
+<p><a href="https://github.com/FARSTBITER/LMT/wiki/Niter-Ore">Niter ore</a> & <a href="https://github.com/FARSTBITER/LMT/wiki/Deepslate-Niter-Ore">deepslate niter ore</a> when mined using a pickaxe drops 1 piece of niter. If the pickaxe is enchanted with Fortune, it may drop an extra piece per level of Fortune, up to a maximum of 4 with Fortune III.</p>
 <h3>Crafting</h3>
 <p><img src="https://i.ibb.co/h6G03Yy/Craft-Niter.png"></img></p>
 <h3>Smelting & Blasting</h3>
