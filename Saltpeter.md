@@ -1,2 +1,0 @@
-<h1>Saltpeter</h1>
-<p>It's suitable for manually crafting gunpowder. It can be found as ore in desert and traded with wandering trader. It's used as fuel in furnaces (for 4 operations) and in minecarts with furnace. It can also replace coal in crafting campfires, torches, and fire charges. And of course you can make a block out of saltpeter!</p>
