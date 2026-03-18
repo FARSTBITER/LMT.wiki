@@ -8,6 +8,6 @@
 </tr>
 <tr>
 <td><b>Food</b></td>
-<td><a href="https://github.com/FARSTBITER/LMT/wiki/Jerky"><b>Jerky</b></a></td>
+<td><a href="https://github.com/FARSTBITER/LMT/wiki/Jerky"><b>Jerky</b></a>, <a href="https://github.com/FARSTBITER/LMT/wiki/Fried-Egg"><b>Fried Egg</b></a></td>
 </tr>
 </table>
