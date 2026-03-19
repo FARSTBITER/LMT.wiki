@@ -16,7 +16,7 @@
 </table>
 <table>
 <tr>
-<td align="center" colspan="2"><b>Features</b></td>
+<td align="center" colspan="3"><b>Features</b></td>
 </tr>
 <tr>
 <td><a href="https://github.com/FARSTBITER/LMT/wiki/Blocks"><b>Blocks</b></a></td>
