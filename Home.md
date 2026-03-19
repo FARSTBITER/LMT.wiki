@@ -21,5 +21,6 @@
 <tr>
 <td><a href="https://github.com/FARSTBITER/LMT/wiki/Blocks"><b>Blocks</b></a></td>
 <td><a href="https://github.com/FARSTBITER/LMT/wiki/Items"><b>Items</b></a></td>
+<td><a href="https://github.com/FARSTBITER/LMT/wiki/Advancements"><b>Advancements</b></a></td>
 </tr>
 </table>
